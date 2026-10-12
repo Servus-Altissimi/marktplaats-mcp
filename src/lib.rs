@@ -10,6 +10,7 @@ mod html;
 mod image;
 mod platform;
 mod query;
+mod stats;
 
 pub use categories::{CATEGORIES, Category};
 pub use detail::{Detail, DetailCategory, Seller, detail, listing_url};
@@ -21,3 +22,4 @@ pub use query::{
     Attribute, CategoryOption, Facet, FacetCategory, FacetValue, Listing, Location, Page, PriceInfo, Query,
     SellerInformation, Sort, search,
 };
+pub use stats::{Prices, prices};
