@@ -2,13 +2,17 @@
 
 mod categories;
 mod date;
+mod detail;
 mod error;
 mod fetch;
 mod filter;
+mod html;
+mod image;
 mod platform;
 mod query;
 
 pub use categories::{CATEGORIES, Category};
+pub use detail::{Detail, DetailCategory, Seller, detail, listing_url};
 pub use error::Error;
 pub use fetch::{Fetch, Http};
 pub use filter::passes;
