@@ -7,6 +7,10 @@ description = "MCP server for searching Marktplaats and 2dehands listings"
 license = "MIT"
 repository = "https://github.com/Servus-Altissimi/marktplaats-mcp"
 
+[[bin]]
+name = "marktplaats-mcp"
+path = "src/main.rs"
+
 [dependencies]
 chrono = "0.4.45"
 fastrand = "2.5.0"
