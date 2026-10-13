@@ -1,0 +1,260 @@
+{
+ "listings": [
+  {
+   "itemId": "m1",
+   "title": "Gazelle damesfiets",
+   "description": "Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. Nette damesfiets, café-gebruik. ",
+   "priceInfo": {
+    "priceCents": 17500,
+    "priceType": "FIXED"
+   },
+   "location": {
+    "cityName": "Utrecht",
+    "countryName": "Nederland",
+    "distanceMeters": 2000
+   },
+   "date": "Vandaag",
+   "imageUrls": [
+    "//images.marktplaats.com/api/v1/hz-mp-pro-listing/images/m1?rule=ecg_mp_eps$_82.jpg"
+   ],
+   "vipUrl": "/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m1-fiets",
+   "attributes": [
+    {
+     "key": "condition",
+     "value": "Zo goed als nieuw",
+     "values": [
+      "Zo goed als nieuw"
+     ]
+    },
+    {
+     "key": "delivery",
+     "value": "Ophalen",
+     "values": [
+      "Ophalen"
+     ]
+    }
+   ],
+   "sellerInformation": {
+    "sellerId": 1,
+    "sellerName": "verkoper",
+    "showSoiUrl": true,
+    "showWebsiteUrl": false,
+    "isVerified": true
+   },
+   "priorityProduct": "DAGTOPPER",
+   "categoryId": 447
+  },
+  {
+   "itemId": "m2",
+   "title": "Batavus, gereserveerd",
+   "description": "Korte beschrijving",
+   "priceInfo": {
+    "priceCents": 9000,
+    "priceType": "RESERVED"
+   },
+   "location": {
+    "cityName": "Utrecht",
+    "countryName": "Nederland",
+    "distanceMeters": 3000
+   },
+   "date": "Gisteren",
+   "imageUrls": [
+    "//images.marktplaats.com/api/v1/hz-mp-pro-listing/images/m2?rule=ecg_mp_eps$_82.jpg"
+   ],
+   "vipUrl": "/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2-fiets",
+   "attributes": [],
+   "sellerInformation": {
+    "sellerId": 1,
+    "sellerName": "verkoper",
+    "showSoiUrl": true,
+    "showWebsiteUrl": false,
+    "isVerified": false
+   },
+   "priorityProduct": "NONE",
+   "categoryId": 447
+  },
+  {
+   "itemId": "m3",
+   "title": "Oude fiets",
+   "description": "Korte beschrijving",
+   "priceInfo": {
+    "priceCents": 0,
+    "priceType": "FAST_BID"
+   },
+   "location": {
+    "cityName": "Utrecht",
+    "countryName": "Nederland",
+    "distanceMeters": 4000
+   },
+   "date": "8 okt 26",
+   "imageUrls": [],
+   "vipUrl": "/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m3-fiets",
+   "attributes": [],
+   "sellerInformation": {
+    "sellerId": 1,
+    "sellerName": "verkoper",
+    "showSoiUrl": true,
+    "showWebsiteUrl": false,
+    "isVerified": false
+   },
+   "priorityProduct": "NONE",
+   "categoryId": 447
+  },
+  {
+   "itemId": "m4",
+   "title": "Vintage Gazelle",
+   "description": "Korte beschrijving",
+   "priceInfo": {
+    "priceCents": 13000,
+    "priceType": "MIN_BID"
+   },
+   "location": {
+    "cityName": "Utrecht",
+    "countryName": "Nederland",
+    "distanceMeters": 5000
+   },
+   "date": "Eergisteren",
+   "imageUrls": [
+    "//images.marktplaats.com/api/v1/hz-mp-pro-listing/images/m4?rule=ecg_mp_eps$_82.jpg"
+   ],
+   "vipUrl": "/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m4-fiets",
+   "attributes": [],
+   "sellerInformation": {
+    "sellerId": 1,
+    "sellerName": "verkoper",
+    "showSoiUrl": true,
+    "showWebsiteUrl": false,
+    "isVerified": false
+   },
+   "priorityProduct": "NONE",
+   "categoryId": 447
+  },
+  {
+   "itemId": "m5",
+   "title": "Gratis kinderfiets",
+   "description": "Korte beschrijving",
+   "priceInfo": {
+    "priceCents": 0,
+    "priceType": "FREE"
+   },
+   "location": {
+    "cityName": "Utrecht",
+    "countryName": "Nederland",
+    "distanceMeters": -1000
+   },
+   "date": "Gisteren",
+   "imageUrls": [
+    "//images.marktplaats.com/api/v1/hz-mp-pro-listing/images/m5?rule=ecg_mp_eps$_82.jpg"
+   ],
+   "vipUrl": "/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m5-fiets",
+   "attributes": [],
+   "sellerInformation": {
+    "sellerId": 1,
+    "sellerName": "verkoper",
+    "showSoiUrl": true,
+    "showWebsiteUrl": false,
+    "isVerified": false
+   },
+   "priorityProduct": "NONE",
+   "categoryId": 447
+  }
+ ],
+ "totalResultCount": 7500,
+ "maxAllowedPageNumber": 50,
+ "hasErrors": false,
+ "facets": [
+  {
+   "key": "PriceCents",
+   "type": "AttributeRangeFacet"
+  },
+  {
+   "key": "RelevantCategories",
+   "type": "CategoryTreeFacet",
+   "categories": [
+    {
+     "id": 445,
+     "selected": true,
+     "label": "Fietsen en Brommers",
+     "parentId": null
+    },
+    {
+     "id": 678,
+     "selected": false,
+     "label": "Motoren",
+     "parentId": null
+    },
+    {
+     "id": 451,
+     "histogramCount": 2466,
+     "selected": false,
+     "label": "Elektrische fietsen",
+     "parentId": 445
+    },
+    {
+     "id": 447,
+     "histogramCount": 5883,
+     "selected": false,
+     "label": "Fietsen | Dames | Damesfietsen",
+     "parentId": 445
+    }
+   ]
+  },
+  {
+   "id": 565,
+   "key": "condition",
+   "type": "AttributeGroupFacet",
+   "label": "Conditie",
+   "attributeGroup": [
+    {
+     "attributeValueKey": "Nieuw",
+     "attributeValueId": 30,
+     "attributeValueLabel": "Nieuw",
+     "histogramCount": 1626
+    },
+    {
+     "attributeValueKey": "Gebruikt",
+     "attributeValueId": 32,
+     "attributeValueLabel": "Gebruikt",
+     "histogramCount": 10626
+    }
+   ]
+  },
+  {
+   "id": 987654321,
+   "key": "offeredSince",
+   "type": "AttributeGroupFacet",
+   "label": "Aangeboden sinds",
+   "attributeGroup": [
+    {
+     "attributeValueKey": "Vandaag",
+     "attributeValueLabel": "Vandaag",
+     "histogramCount": 472
+    }
+   ]
+  }
+ ],
+ "searchCategoryOptions": [
+  {
+   "fullName": "Fietsen en Brommers",
+   "id": 445,
+   "key": "fietsen-en-brommers",
+   "name": "Fietsen en Brommers"
+  },
+  {
+   "fullName": "Fietsen | Dames | Damesfietsen",
+   "id": 447,
+   "key": "fietsen-dames-damesfietsen",
+   "name": "Damesfietsen",
+   "parentId": 445,
+   "parentKey": "fietsen-en-brommers"
+  },
+  {
+   "fullName": "Elektrische fietsen",
+   "id": 451,
+   "key": "elektrische-fietsen",
+   "name": "Elektrische fietsen",
+   "parentId": 445,
+   "parentKey": "fietsen-en-brommers"
+  }
+ ]
+}
