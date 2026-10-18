@@ -507,19 +507,33 @@ async fn price_stats_pages_and_dedups() {
 }
 
 #[tokio::test(start_paused = true)]
+async fn price_stats_reads_past_short_pages() {
+    let fake = Fake::new(vec![
+        ("offset=0&", Ok(priced_page(0, 55))),
+        ("offset=100&", Ok(priced_page(100, 40))),
+        ("offset=200&", Ok(priced_page(0, 0))),
+    ]);
+    let (client, _) = connect(&fake).await;
+    let args = json!({"queries": [{"query": "fiets"}], "sample": 300});
+    let result = data(&call(&client, "price_stats", args).await);
+    assert_eq!(result["results"][0]["sampled"], 95);
+    assert_eq!(fake.seen().len(), 3);
+}
+
+#[tokio::test(start_paused = true)]
 async fn price_stats_keeps_going() {
     let fake = Fake::new(vec![("query=fiets", Ok(SEARCH.into())), ("query=lamp", Err(Error::Status(503)))]);
     let (client, _) = connect(&fake).await;
     let args = json!({"queries": [{"query": "fiets"}, {"query": "lamp"}], "sample": 250});
     let result = data(&call(&client, "price_stats", args).await);
     let fiets = &result["results"][0];
-    // The fixture page has 5 listings, fewer than asked: the last page, so one request; reserved m2 filtered.
+    // The same 5 listings on all three pages count once; reserved m2 is filtered.
     assert_eq!(fiets["sampled"], 4);
     assert_eq!(fiets["priced"], 1);
     assert_eq!(fiets["median_cents"], 17500);
     assert_eq!(result["results"][1]["error"], "upstream returned HTTP 503");
     assert_eq!(result["results"][1]["median_cents"], Value::Null);
-    assert_eq!(fake.seen().len(), 2);
+    assert_eq!(fake.seen().len(), 4);
 }
 
 #[tokio::test]

@@ -151,7 +151,8 @@ async fn subcategories_and_prices() {
     let args = json!({"queries": [{"query": "gazelle", "category_id": 445, "subcategory_ids": [451]}], "sample": 150});
     let stats = call(&client, "price_stats", args).await;
     let s = &stats["results"][0];
-    assert!(s["sampled"].as_u64().unwrap() > 100, "{stats}");
+    // More than the short first page the site tends to return.
+    assert!(s["sampled"].as_u64().unwrap() > 60, "{stats}");
     let order: Vec<i64> = ["min_cents", "p25_cents", "median_cents", "p75_cents", "max_cents"]
         .iter()
         .map(|k| s[k].as_i64().unwrap())

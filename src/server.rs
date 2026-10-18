@@ -396,7 +396,8 @@ Invalid arguments fail the whole call before anything is sent; an upstream failu
                                 .into_iter()
                                 .filter(|l| seen.insert(l.item_id.clone()) && passes(l, query, today)),
                         );
-                        if read < size as usize {
+                        // The site returns short pages while more follow.
+                        if read == 0 || u64::from(offset + size) >= result.total {
                             break;
                         }
                     }
